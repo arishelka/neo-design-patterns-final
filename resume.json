@@ -1,0 +1,36 @@
+{
+  "header": {
+    "name": "Олексій Коваленко",
+    "title": "Full Stack TypeScript Developer",
+    "email": "oleksiy.kovalenko@example.com",
+    "phone": "+380 50 123 45 67"
+  },
+  "summary": {
+    "text": "Досвідчений розробник із понад 4 роками комерційного досвіду у створенні масштабованих веб-додатків. Спеціалізуюся на архітектурі Clean Code, TypeScript та патернах проєктування."
+  },
+  "experience": {
+    "company": "Tech Solutions Inc.",
+    "role": "Senior Developer",
+    "period": "2024 - Теперішній час",
+    "projects": [
+      {
+        "name": "Cloud Dashboard AI",
+        "description": "Платформа для аналітики хмарних обчислень за допомогою штучного інтелекту.",
+        "isRecent": true
+      },
+      {
+        "name": "E-Commerce Core",
+        "description": "Перенесення монолітної архітектури магазину на мікрофронтенди.",
+        "isRecent": false
+      }
+    ]
+  },
+  "education": {
+    "institution": "Київський національний університет імені Тараса Шевченка",
+    "degree": "Магістр комп'ютерних наук",
+    "year": "2022"
+  },
+  "skills": {
+    "list": ["TypeScript", "JavaScript", "Design Patterns", "Vite", "HTML5 & CSS3", "Node.js"]
+  }
+}

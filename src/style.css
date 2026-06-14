@@ -1,0 +1,71 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+#resume-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #edf2f7;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+h1, h2, h3 {
+    color: #2d3748;
+    margin-top: 0;
+}
+
+.contacts span {
+    margin-right: 15px;
+    color: #718096;
+    font-size: 0.9em;
+}
+
+.project-item {
+    background: #f7fafc;
+    border-left: 4px solid #cbd5e0;
+    padding: 12px 15px;
+    margin-top: 10px;
+    border-radius: 0 4px 4px 0;
+    transition: transform 0.2s;
+}
+
+/* Декоратор додаватиме цей клас */
+.project-item.highlight {
+    border-left-color: #e53e3e;
+    background-color: #fff5f5;
+    box-shadow: 0 2px 8px rgba(229, 62, 62, 0.1);
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.skills-list li {
+    background: #e2e8f0;
+    color: #4a5568;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 500;
+}
